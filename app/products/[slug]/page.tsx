@@ -81,9 +81,6 @@ export default async function ProductPage({
               We scope the page, links and contact fields with you as part of
               the project.
             </p>
-            <Link className="text-link" href="/ecard-demo">
-              Try the interactive e-card experience
-            </Link>
           </div>
         </section>
       )}
