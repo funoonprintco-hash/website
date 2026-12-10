@@ -1,4 +1,5 @@
 import { imageSize } from "@/lib/image-size";
+import { HomeBrandLoader } from "@/components/home-brand-loader";
 import Link from "next/link";
 import { FinishExplorer } from "@/components/finish-explorer";
 import { SurfaceLight } from "@/components/surface-light";
@@ -26,6 +27,7 @@ export const metadata = pageMetadata(
 export default function HomePage() {
   return (
     <>
+      <HomeBrandLoader />
       <section className="home-hero dark-surface">
         <div className="shell hero-layout">
           <div className="hero-copy">
