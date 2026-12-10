@@ -32,7 +32,22 @@ export type WorkItem = {
     lessons: string[];
   };
 };
+const shadowCurtains: WorkItem = {
+  slug: "shadow-curtains-business-cards",
+  title: "Business Cards",
+  category: "Business Cards & Stationery",
+  image: "/work/shadow-curtains-business-cards-private.webp",
+  imageAlt: "Shadow Curtains vertical business cards in maroon and ivory on a charcoal background",
+  client: "Shadow Curtains",
+  size: "tall",
+  deliverables: ["Double-sided business cards", "Vertical branded card design"],
+  description: "A business-card project for Shadow Curtains, pairing a deep maroon and ivory palette with curved brand graphics and a clear, double-sided layout.",
+  note: "Styled mockup of the completed design. Personal contact information and the QR code are obscured for privacy.",
+  relatedProducts: ["business-cards", "corporate-printing"],
+  gallery: [{ src: "/work/shadow-curtains-business-cards-private.webp", alt: "Front and back of the Shadow Curtains business cards with personal details obscured" }],
+};
 export const workItems: WorkItem[] = [
+  ...(process.env.NEXT_PUBLIC_SHADOW_PORTFOLIO_READY === "true" ? [shadowCurtains] : []),
   {
     slug: "business-cards",
     title: "Business Cards",
