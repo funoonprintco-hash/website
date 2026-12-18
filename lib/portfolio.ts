@@ -144,12 +144,16 @@ export const workItems: WorkItem[] = [
     title: "Branded Apparel",
     category: "Apparel",
     client: "Black Bullet Performance Garage",
-    image: "/work/black-bullet-branded-apparel.webp",
-    imageAlt: "Completed dark branded garments with Black Bullet Performance Garage chest and sleeve logos",
+    image: "/work/black-bullet-studio.webp",
+    imageAlt: "Three-view presentation of Black Bullet Performance Garage charcoal polo with front, back and sleeve branding",
     deliverables: ["Branded garments with chest and sleeve graphics"],
     description: "Branded apparel for Black Bullet Performance Garage, with its distinctive red and white identity carried across dark garments.",
     relatedProducts: ["corporate-apparel"],
-    gallery: [{ src: "/work/black-bullet-branded-apparel.webp", alt: "Black Bullet Performance Garage completed branded apparel order" }],
+    note: "Studio-styled presentation alongside a photograph of the completed order.",
+    gallery: [
+      { src: "/work/black-bullet-studio.webp", alt: "Front, back and side views of Black Bullet Performance Garage branded polo" },
+      { src: "/work/black-bullet-branded-apparel.webp", alt: "Photograph of the completed Black Bullet Performance Garage apparel order" },
+    ],
   },
 ];
 export const workFilters: (WorkCategory | "All")[] = [
