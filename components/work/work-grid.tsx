@@ -9,6 +9,24 @@ export function WorkGrid() {
     active === "All"
       ? workItems
       : workItems.filter((w) => w.category === active);
+  // Show every delivered gift in the same portfolio grid, linking to its parent project.
+  const giftTitles: Record<string, string> = {
+    "/work/maxline-gifts-bag.webp": "Branded Carry Bag",
+    "/work/maxline-gifts-usb.webp": "Branded USB Drive",
+    "/work/maxline-gifts-desk-accessory.webp": "Branded Desk Accessory",
+    "/work/maxline-gifts-notebook.webp": "Branded Spiral Notebook",
+    "/work/maxline-gifts-mug.webp": "Branded Mug",
+  };
+  const cards = items.flatMap((item) =>
+    item.category === "Corporate Gifts"
+      ? item.gallery.map((img) => ({
+          ...item,
+          title: giftTitles[img.src] ?? item.title,
+          image: img.src,
+          imageAlt: img.alt,
+        }))
+      : [item],
+  );
   return (
     <>
       <div
@@ -30,11 +48,12 @@ export function WorkGrid() {
       <p className="results-count" role="status">
         {items.length} {items.length === 1 ? "project" : "projects"}
         {active !== "All" ? ` in ${active}` : " selected"}
+        {cards.length > items.length ? ` · ${cards.length} items on display` : ""}
       </p>
       {items.length ? (
         <div className="work-pair">
-          {items.map((item) => (
-            <WorkCard key={item.slug} item={item} />
+          {cards.map((item) => (
+            <WorkCard key={`${item.slug}:${item.image}`} item={item} />
           ))}
         </div>
       ) : (

@@ -4,7 +4,7 @@ import { WorkGrid } from "@/components/work/work-grid";
 import { pageMetadata } from "@/lib/metadata";
 export const metadata = pageMetadata(
   "Our Work",
-  "Explore approved completed Funoon FZC projects, including Maxline business cards and branded event displays.",
+  "Explore approved completed Funoon FZC projects, including business cards, apparel, corporate gifts and branded event displays.",
   "/work",
 );
 export default function WorkPage() {

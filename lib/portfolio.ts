@@ -42,12 +42,11 @@ const shadowCurtains: WorkItem = {
   size: "tall",
   deliverables: ["Double-sided business cards", "Vertical branded card design"],
   description: "A business-card project for Shadow Curtains, pairing a deep maroon and ivory palette with curved brand graphics and a clear, double-sided layout.",
-  note: "Styled mockup of the completed design. Personal contact information and the QR code are obscured for privacy.",
+  note: "Styled presentation of the completed project. Contact lines are obscured.",
   relatedProducts: ["business-cards", "corporate-printing"],
-  gallery: [{ src: "/work/shadow-curtains-business-cards-private.webp", alt: "Front and back of the Shadow Curtains business cards with personal details obscured" }],
+  gallery: [{ src: "/work/shadow-curtains-business-cards-private.webp", alt: "Front and back of the Shadow Curtains business cards with contact lines obscured" }],
 };
 export const workItems: WorkItem[] = [
-  ...(process.env.NEXT_PUBLIC_SHADOW_PORTFOLIO_READY === "true" ? [shadowCurtains] : []),
   {
     slug: "business-cards",
     title: "Business Cards",
@@ -125,6 +124,20 @@ export const workItems: WorkItem[] = [
     note: "Styled product image supplied for this project. Fabric, sizing and branding methods are confirmed individually for each new order.",
     relatedProducts: ["corporate-apparel"],
     gallery: [{src:"/work/maxline-polo.webp",alt:"White Maxline-branded polo shirt — styled product image"}],
+  },
+  shadowCurtains,
+  {
+    slug: "ls-nation-oversized-tshirt",
+    title: "Oversized T-Shirt",
+    category: "Apparel",
+    client: "LS Nation UAE",
+    image: "/work/ls-nation-oversized-tshirt.webp",
+    imageAlt: "Olive-grey oversized T-shirt with LS Nation UAE chest branding",
+    deliverables: ["Branded oversized T-shirt"],
+    description: "An oversized T-shirt project for LS Nation UAE, featuring a muted olive-grey colour and branded chest artwork.",
+    note: "Styled presentation of the completed apparel project.",
+    relatedProducts: ["corporate-apparel"],
+    gallery: [{ src: "/work/ls-nation-oversized-tshirt.webp", alt: "LS Nation UAE oversized T-shirt with dropped shoulders and left-chest branding" }],
   },
 ];
 export const workFilters: (WorkCategory | "All")[] = [
