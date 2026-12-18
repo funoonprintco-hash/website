@@ -17,7 +17,22 @@ export function WorkGrid() {
     "/work/maxline-gifts-notebook.webp": "Branded Spiral Notebook",
     "/work/maxline-gifts-mug.webp": "Branded Mug",
   };
-  const cards = items.flatMap((item) =>
+  // Lead the unfiltered portfolio with a mix of clients and types of work.
+  const featured = [
+    "black-bullet-branded-apparel",
+    "maxline-corporate-gifts",
+    "shadow-curtains-business-cards",
+    "ls-nation-oversized-tshirt",
+  ];
+  const rank = (slug: string) => {
+    const index = featured.indexOf(slug);
+    return index < 0 ? featured.length : index;
+  };
+  const orderedItems =
+    active === "All"
+      ? [...items].sort((a, b) => rank(a.slug) - rank(b.slug))
+      : items;
+  const expandedCards = orderedItems.flatMap((item) =>
     item.slug === "maxline-corporate-gifts"
       ? item.gallery.map((img) => ({
           ...item,
@@ -27,6 +42,22 @@ export function WorkGrid() {
         }))
       : [item],
   );
+  // Keep one gift near the top; the other gift cards stay in the same grid.
+  const cards =
+    active === "All"
+      ? [
+          ...expandedCards.filter(
+            (item) =>
+              item.slug !== "maxline-corporate-gifts" ||
+              item.image === "/work/maxline-gifts-bag.webp",
+          ),
+          ...expandedCards.filter(
+            (item) =>
+              item.slug === "maxline-corporate-gifts" &&
+              item.image !== "/work/maxline-gifts-bag.webp",
+          ),
+        ]
+      : expandedCards;
   return (
     <>
       <div
