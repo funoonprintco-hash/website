@@ -139,6 +139,18 @@ export const workItems: WorkItem[] = [
     relatedProducts: ["corporate-apparel"],
     gallery: [{ src: "/work/ls-nation-oversized-tshirt.webp", alt: "LS Nation UAE oversized T-shirt with dropped shoulders and left-chest branding" }],
   },
+  {
+    slug: "black-bullet-branded-apparel",
+    title: "Branded Apparel",
+    category: "Apparel",
+    client: "Black Bullet Performance Garage",
+    image: "/work/black-bullet-branded-apparel.webp",
+    imageAlt: "Completed dark branded garments with Black Bullet Performance Garage chest and sleeve logos",
+    deliverables: ["Branded garments with chest and sleeve graphics"],
+    description: "Branded apparel for Black Bullet Performance Garage, with its distinctive red and white identity carried across dark garments.",
+    relatedProducts: ["corporate-apparel"],
+    gallery: [{ src: "/work/black-bullet-branded-apparel.webp", alt: "Black Bullet Performance Garage completed branded apparel order" }],
+  },
 ];
 export const workFilters: (WorkCategory | "All")[] = [
   "All",
