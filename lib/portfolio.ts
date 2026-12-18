@@ -155,6 +155,22 @@ export const workItems: WorkItem[] = [
       { src: "/work/black-bullet-branded-apparel.webp", alt: "Photograph of the completed Black Bullet Performance Garage apparel order" },
     ],
   },
+  {
+    slug: "maxline-2027-desktop-calendar",
+    title: "2027 Desktop Calendar",
+    category: "Corporate Gifts",
+    client: "Maxline",
+    image: "/work/maxline-2027-calendar.webp",
+    imageAlt: "Maxline 2027 blue and white desktop calendar with anniversary emblem and spiral binding",
+    deliverables: ["Branded 2027 desktop calendar", "Spiral-bound pages and freestanding triangular base"],
+    description: "A branded desktop calendar for Maxline, featuring the company’s blue identity, 20th anniversary emblem and logistics imagery for 2027.",
+    note: "Studio-styled mockup alongside a still from the completed order. Small contact details and QR on the mockup are illustrative.",
+    relatedProducts: ["corporate-gifts", "corporate-printing"],
+    gallery: [
+      { src: "/work/maxline-2027-calendar.webp", alt: "Studio-styled presentation of the Maxline desk calendar" },
+      { src: "/work/maxline-2027-calendar-original.webp", alt: "Original video still showing the completed Maxline 2027 calendar" },
+    ],
+  },
 ];
 export const workFilters: (WorkCategory | "All")[] = [
   "All",

@@ -18,7 +18,7 @@ export function WorkGrid() {
     "/work/maxline-gifts-mug.webp": "Branded Mug",
   };
   const cards = items.flatMap((item) =>
-    item.category === "Corporate Gifts"
+    item.slug === "maxline-corporate-gifts"
       ? item.gallery.map((img) => ({
           ...item,
           title: giftTitles[img.src] ?? item.title,
