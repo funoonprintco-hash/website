@@ -1,7 +1,7 @@
 export const site = {
   name: "Funoon FZC",
   shortName: "Funoon",
-  url: "https://www.funoonprintco.com",
+  url: "https://www.funoonfzc.com",
   positioning: "Corporate branding, print & merchandise",
   tagline: "MADE TO BE SEEN.",
   location: "Sharjah, UAE",
